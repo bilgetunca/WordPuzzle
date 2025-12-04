@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">wordpuzzle</string>
+    <string name="word_brown">brown</string>
+    <string name="word_court">court</string>
+    <string name="word_final">final</string>
+    <string name="word_nurse">nurse</string>
+    <string name="word_smile">smile</string>
+    <string name="word_relax">relax</string>
+
+
+</resources>
